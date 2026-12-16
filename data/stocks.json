@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:01:06+00:00",
+  "generated_at": "2026-12-16T02:03:19+00:00",
   "stocks": [
     {
       "ticker": "AAPL",
@@ -9,7 +9,7 @@
         {
           "id": "pe_ratio",
           "label": "Koers/Winst-verhouding",
-          "value": 37.045662,
+          "value": 36.48998,
           "unit": "x",
           "color": "red",
           "source": "Yahoo Finance",
@@ -70,7 +70,7 @@
         {
           "id": "pe_ratio",
           "label": "Koers/Winst-verhouding",
-          "value": 22.348122,
+          "value": 22.039665,
           "unit": "x",
           "color": "yellow",
           "source": "Yahoo Finance",
@@ -131,7 +131,7 @@
         {
           "id": "pe_ratio",
           "label": "Koers/Winst-verhouding",
-          "value": 13.921149,
+          "value": 13.711227,
           "unit": "x",
           "color": "green",
           "source": "Yahoo Finance",
@@ -192,7 +192,7 @@
         {
           "id": "pe_ratio",
           "label": "Koers/Winst-verhouding",
-          "value": 20.149563,
+          "value": 20.280518,
           "unit": "x",
           "color": "yellow",
           "source": "Yahoo Finance",
@@ -253,7 +253,7 @@
         {
           "id": "pe_ratio",
           "label": "Koers/Winst-verhouding",
-          "value": 13.278195,
+          "value": 12.805585,
           "unit": "x",
           "color": "green",
           "source": "Yahoo Finance",
@@ -289,7 +289,7 @@
         {
           "id": "free_cash_flow",
           "label": "Free Cash Flow",
-          "value": 98337628160,
+          "value": 77337624576,
           "unit": "$",
           "color": "green",
           "source": "Yahoo Finance",
@@ -314,7 +314,7 @@
         {
           "id": "pe_ratio",
           "label": "Koers/Winst-verhouding",
-          "value": 402.85556,
+          "value": 406.86667,
           "unit": "x",
           "color": "red",
           "source": "Yahoo Finance",
@@ -375,7 +375,7 @@
         {
           "id": "pe_ratio",
           "label": "Koers/Winst-verhouding",
-          "value": 31.381292,
+          "value": 31.391659,
           "unit": "x",
           "color": "yellow",
           "source": "Yahoo Finance",
@@ -436,7 +436,7 @@
         {
           "id": "pe_ratio",
           "label": "Koers/Winst-verhouding",
-          "value": 8.010416,
+          "value": 7.802083,
           "unit": "x",
           "color": "green",
           "source": "Yahoo Finance",
